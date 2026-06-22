@@ -1,0 +1,6 @@
+{
+  "name": "E-Commerce PHP & MySQL Developer Hub",
+  "description": "An interactive, production-ready PHP & MySQL XAMPP e-commerce codebase and project builder, featuring a fully interactive live customer portal and admin panel simulator, alongside a source code explorer and downloader.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
